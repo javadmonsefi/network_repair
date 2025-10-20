@@ -1,0 +1,20 @@
+Open CMD (Run as Administrator):
+
+...............................
+
+# Default Route Deletion for Network Troubleshooting
+
+route delete 0.0.0.0
+route delete ::/0
+
+# Network Reset and Troubleshooting
+
+netsh winsock reset
+netsh int ip reset
+ipconfig /release
+ipconfig /renew
+ipconfig /flushdns
+
+...............................
+
+(Restart Your Pc)
